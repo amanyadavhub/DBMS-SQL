@@ -1,0 +1,117 @@
+SQL> CREATE TABLE ITEM_MASTER(
+  2  ID INT,
+  3  NAME VARCHAR2(20),
+  4  TYPE VARCHAR2(10),
+  5  PRICE NUMBER(9,2),
+  6  QUALITY VARCHAR2(10),
+  7  ITEMPACK DATE
+  8  );
+
+Table created.
+
+SQL> INSERT INTO ITEM_MASTER VALUES('11','DAIRYMILK','CHOCOLATE',500,'GOOD','12-AUG-2000')
+  2  INSERT INTO ITEM_MASTER VALUES('11','DAIRYMILK','CHOCOLATE',500,'GOOD','12-AUG-2000');
+INSERT INTO ITEM_MASTER VALUES('11','DAIRYMILK','CHOCOLATE',500,'GOOD','12-AUG-2000')
+*
+ERROR at line 2:
+ORA-00933: SQL command not properly ended 
+
+
+SQL> INSERT INTO ITEM_MASTER VALUES('11','DAIRYMILK','CHOCOLATE',500,'GOOD','12-AUG-2000');
+
+1 row created.
+
+SQL> INSERT INTO COMPANY VALUES('12','KAJUKATRI','MITHAI',1000,'VERYGOOD','15-JAN-2016');
+
+1 row created.
+
+SQL>  INSERT INTO COMPANY VALUES('13','PIZZA','FASTFOOD',350,'AVERAGE','20-FEB-2015');
+
+1 row created.
+
+SQL> INSERT INTO COMPANY VALUES('14','ORANGEJUICE','JUICE',50,'BEST','05-FEB-2016');
+
+1 row created.
+
+SQL> INSERT INTO COMPANY VALUES('15','NANILLA CAKE','BAKERYITEM',2000,'GOOD','01-JAN-2016');
+
+1 row created.
+
+SQL> SELECT * FROM COMPANY;
+
+        ID NAME                 TYPE            PRICE QUALITY    ITEMPACK       
+---------- -------------------- ---------- ---------- ---------- ---------      
+        12 KAJUKATRI            MITHAI           1000 VERYGOOD   15-JAN-16      
+        13 PIZZA                FASTFOOD          350 AVERAGE    20-FEB-15      
+        14 ORANGEJUICE          JUICE              50 BEST       05-FEB-16      
+        15 NANILLA CAKE         BAKERYITEM       2000 GOOD       01-JAN-16      
+
+SQL> SELECT PRICE,QUALITY,ITEMPACKDATE
+  2  FROM STORE;
+FROM STORE
+     *
+ERROR at line 2:
+ORA-00942: table or view does not exist 
+
+
+SQL> SELECT PRICE,QUALITY,ITEMPACK
+  2  FROM STORE;
+FROM STORE
+     *
+ERROR at line 2:
+ORA-00942: table or view does not exist 
+
+
+SQL> SELECT PRICE,QUALITY,ITEMPACKDATE
+  2  FROM ITEM_MASTER;
+SELECT PRICE,QUALITY,ITEMPACKDATE
+                     *
+ERROR at line 1:
+ORA-00904: "ITEMPACKDATE": invalid identifier 
+
+
+SQL> SELECT PRICE,QUALITY,ITEMPACK
+  2  FROM ITEM_MASTER;
+
+     PRICE QUALITY    ITEMPACK                                                  
+---------- ---------- ---------                                                 
+       500 GOOD       12-AUG-00                                                 
+
+SQL> SELECT QUALITY
+  2  FROM ITEM_MASTER;
+
+QUALITY                                                                         
+----------                                                                      
+GOOD                                                                            
+
+SQL> SELECT * FROM STORE ORDER BY QUALITY;
+SELECT * FROM STORE ORDER BY QUALITY
+              *
+ERROR at line 1:
+ORA-00942: table or view does not exist 
+
+
+SQL> SELECT * FROM ITEM_MASTER ORDER BY QUALITY;
+
+        ID NAME                 TYPE            PRICE QUALITY    ITEMPACK       
+---------- -------------------- ---------- ---------- ---------- ---------      
+        11 DAIRYMILK            CHOCOLATE         500 GOOD       12-AUG-00      
+
+SQL> SELECT * FROM ITEM_DETAIL;
+SELECT * FROM ITEM_DETAIL
+              *
+ERROR at line 1:
+ORA-00942: table or view does not exist 
+
+
+SQL> SELECT * FROM ITEM_MASTER;
+
+        ID NAME                 TYPE            PRICE QUALITY    ITEMPACK       
+---------- -------------------- ---------- ---------- ---------- ---------      
+        11 DAIRYMILK            CHOCOLATE         500 GOOD       12-AUG-00      
+
+SQL> COMMIT;
+
+Commit complete.
+
+SQL> SPOOL OFF;

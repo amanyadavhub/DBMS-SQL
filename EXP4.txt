@@ -1,0 +1,496 @@
+SQL> INSERT INTO DEPOSIT VALUES('106','AMRENDRA','MOTIHARI',5000,'05-MAY-2000');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('107','VISHAL','GOPALGANG',6000,'05-MAY-2009');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('108','AMAN','PATNA',9000,'05-MAY-2008');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('109','MONU','HAJIPUR',5000,'05-MAY-2007');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('201','SK','RAJGIR',4000,'05-MAY-2006');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('202','SLOB','RAJGIR',40000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('203','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('204','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('205','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> 
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> SELECT * FROM DEPOSIT;
+
+ACTNO CNAME           BNAME               AMOUNT ADATE                          
+----- --------------- --------------- ---------- ---------                      
+106   AMRENDRA        MOTIHARI              5000 05-MAY-00                      
+107   VISHAL          GOPALGANG             6000 05-MAY-09                      
+108   AMAN            PATNA                 9000 05-MAY-08                      
+109   MONU            HAJIPUR               5000 05-MAY-07                      
+201   SK              RAJGIR                4000 05-MAY-06                      
+202   SLOB            RAJGIR               40000 05-MAY-03                      
+203   SLOBP           RAJGIRO             400000 05-MAY-03                      
+204   SLOBP           RAJGIRO             400000 05-MAY-03                      
+205   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+
+ACTNO CNAME           BNAME               AMOUNT ADATE                          
+----- --------------- --------------- ---------- ---------                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+
+ACTNO CNAME           BNAME               AMOUNT ADATE                          
+----- --------------- --------------- ---------- ---------                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+
+ACTNO CNAME           BNAME               AMOUNT ADATE                          
+----- --------------- --------------- ---------- ---------                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+
+ACTNO CNAME           BNAME               AMOUNT ADATE                          
+----- --------------- --------------- ---------- ---------                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+
+ACTNO CNAME           BNAME               AMOUNT ADATE                          
+----- --------------- --------------- ---------- ---------                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+
+58 rows selected.
+
+SQL> SCREEN CLEAR;
+SP2-0734: unknown command beginning "SCREEN CLE..." - rest of line ignored.
+SQL> CLEAR SCREEN;
+
+SQL> SCREEN UNDO;
+SP2-0734: unknown command beginning "SCREEN UND..." - rest of line ignored.
+SQL> UNDO;
+SP2-0042: unknown command "UNDO" - rest of line ignored.
+SQL> UNDO SCREEN;
+SP2-0734: unknown command beginning "UNDO SCREE..." - rest of line ignored.
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> UNDO SCREEN;
+SP2-0734: unknown command beginning "UNDO SCREE..." - rest of line ignored.
+SQL> UNDO SCREEN;
+SP2-0734: unknown command beginning "UNDO SCREE..." - rest of line ignored.
+SQL> UNDO SCREEN;
+SP2-0734: unknown command beginning "UNDO SCREE..." - rest of line ignored.
+SQL> UNDO SCREEN;
+SP2-0734: unknown command beginning "UNDO SCREE..." - rest of line ignored.
+SP2-0044: For a list of known commands enter HELP
+and to leave enter EXIT.
+SQL> INSERT INTO DEPOSIT VALUES('206','SLOBP','RAJGIRO',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> CLEAR SCREEN;
+
+SQL> INSERT INTO DEPOSIT VALUES('206','AMRENDRA','MOTIHARI',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','AGANDH','MOTIHARI',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','VIDHAYAK','MOTIHARI',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','SIKINDRA','MOTIHARI',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','RAJAN','MOTIHARI',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','VISHWJEET','MOTIHARI',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','MANISH','MOTIHARI',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','ARUN','MOTIHARI',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> INSERT INTO DEPOSIT VALUES('206','MONU','MOTIHARI',400000,'05-MAY-2003');
+
+1 row created.
+
+SQL> SELECT * FROM DEPOIST;
+SELECT * FROM DEPOIST
+              *
+ERROR at line 1:
+ORA-00942: table or view does not exist 
+
+
+SQL> SELECT * FROM DEPOSIT;
+
+ACTNO CNAME           BNAME               AMOUNT ADATE                          
+----- --------------- --------------- ---------- ---------                      
+106   AMRENDRA        MOTIHARI              5000 05-MAY-00                      
+107   VISHAL          GOPALGANG             6000 05-MAY-09                      
+108   AMAN            PATNA                 9000 05-MAY-08                      
+109   MONU            HAJIPUR               5000 05-MAY-07                      
+201   SK              RAJGIR                4000 05-MAY-06                      
+202   SLOB            RAJGIR               40000 05-MAY-03                      
+203   SLOBP           RAJGIRO             400000 05-MAY-03                      
+204   SLOBP           RAJGIRO             400000 05-MAY-03                      
+205   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+
+ACTNO CNAME           BNAME               AMOUNT ADATE                          
+----- --------------- --------------- ---------- ---------                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+
+ACTNO CNAME           BNAME               AMOUNT ADATE                          
+----- --------------- --------------- ---------- ---------                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+
+ACTNO CNAME           BNAME               AMOUNT ADATE                          
+----- --------------- --------------- ---------- ---------                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+
+ACTNO CNAME           BNAME               AMOUNT ADATE                          
+----- --------------- --------------- ---------- ---------                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+
+ACTNO CNAME           BNAME               AMOUNT ADATE                          
+----- --------------- --------------- ---------- ---------                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   SLOBP           RAJGIRO             400000 05-MAY-03                      
+206   AMRENDRA        MOTIHARI            400000 05-MAY-03                      
+206   AGANDH          MOTIHARI            400000 05-MAY-03                      
+206   VIDHAYAK        MOTIHARI            400000 05-MAY-03                      
+
+ACTNO CNAME           BNAME               AMOUNT ADATE                          
+----- --------------- --------------- ---------- ---------                      
+206   SIKINDRA        MOTIHARI            400000 05-MAY-03                      
+206   RAJAN           MOTIHARI            400000 05-MAY-03                      
+206   VISHWJEET       MOTIHARI            400000 05-MAY-03                      
+206   MANISH          MOTIHARI            400000 05-MAY-03                      
+206   ARUN            MOTIHARI            400000 05-MAY-03                      
+206   MONU            MOTIHARI            400000 05-MAY-03                      
+
+72 rows selected.
+
+SQL> SPOOL OFF;

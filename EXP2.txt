@@ -1,0 +1,126 @@
+SQL> CREATE TABLE BRANCH(
+  2  BNAME VARCHAR2(15),
+  3  CITY VARCHAR2(15)
+  4  );
+
+Table created.
+
+SQL> INSERT INTO BRANCH VALUE('BOI','RAJKOT');
+INSERT INTO BRANCH VALUE('BOI','RAJKOT')
+                         *
+ERROR at line 1:
+ORA-00928: missing SELECT keyword 
+
+
+SQL> DESC BRANCH;
+ Name                                      Null?    Type
+ ----------------------------------------- -------- ----------------------------
+ BNAME                                              VARCHAR2(15)
+ CITY                                               VARCHAR2(15)
+
+SQL> INTSERT INTO BRANCH('BANK OF INDIA','BIHAR');
+SP2-0734: unknown command beginning "INTSERT IN..." - rest of line ignored.
+SQL> "INTSERT IN..." - rest of line ignored.
+SP2-0734: unknown command beginning ""INTSERT I..." - rest of line ignored.
+SQL> DESC DEPOSIT;
+ Name                                      Null?    Type
+ ----------------------------------------- -------- ----------------------------
+ ACTNO                                              VARCHAR2(5)
+ CNAME                                              VARCHAR2(15)
+ BNAME                                              VARCHAR2(15)
+ AMOUNT                                             NUMBER(9,2)
+ ADATE                                              DATE
+
+SQL> CREATE TABLE CUSTOMERS(
+  2  CNAME VARCHAR2(15),
+  3  CITY VARCHAR2(15)
+  4  );
+
+Table created.
+
+SQL> CREATE TABLE BORROW(
+  2  LOANNO VARCHAR2(15),
+  3  CNAME VARCHAR2(15),
+  4  BNAME VARCHAR2(15),
+  5  AMOUNT NUMBER(9,2)
+  6  );
+
+Table created.
+
+SQL> INSERT INTO BORROW VALUES('201','ANIL','VRCE',1000);
+
+1 row created.
+
+SQL> SELECT * FROM BORROW;
+
+LOANNO          CNAME           BNAME               AMOUNT                      
+--------------- --------------- --------------- ----------                      
+201             ANIL            VRCE                  1000                      
+
+SQL> INSERT INTO BRANCH VALUES('VARD','NAGPUR');
+
+1 row created.
+
+SQL> SELECT * FROM BRANCH;
+
+BNAME           CITY                                                            
+--------------- ---------------                                                 
+VARD            NAGPUR                                                          
+
+SQL> INSERT INTO DEPOSIT
+  2  VALUE(
+  3  '&ACTNO',
+  4  '&CNAME',
+  5  '&BNAME',
+  6  '&AMOUNT',
+  7  '&DATE');
+Enter value for actno: 104
+old   3: '&ACTNO',
+new   3: '104',
+Enter value for cname: RAJU
+old   4: '&CNAME',
+new   4: 'RAJU',
+Enter value for bname: SONU
+old   5: '&BNAME',
+new   5: 'SONU',
+Enter value for amount: 10000
+old   6: '&AMOUNT',
+new   6: '10000',
+Enter value for date: 12-AUG-2000
+old   7: '&DATE')
+new   7: '12-AUG-2000')
+'104',
+*
+ERROR at line 3:
+ORA-00928: missing SELECT keyword 
+
+
+SQL>  INSERT INTO DEPOSIT
+  2    2  VALUE(
+  3    3  '&ACTNO',
+  4    4  '&CNAME',
+  5    5  '&BNAME',
+  6    6  '&AMOUNT',
+  7    7  '&DATE');
+Enter value for actno: 101
+old   3:   3  '&ACTNO',
+new   3:   3  '101',
+Enter value for cname: RAJU
+old   4:   4  '&CNAME',
+new   4:   4  'RAJU',
+Enter value for bname: SONU
+old   5:   5  '&BNAME',
+new   5:   5  'SONU',
+Enter value for amount: 10000
+old   6:   6  '&AMOUNT',
+new   6:   6  '10000',
+Enter value for date: 12-AUG-2000
+old   7:   7  '&DATE')
+new   7:   7  '12-AUG-2000')
+  2  VALUE(
+  *
+ERROR at line 2:
+ORA-00926: missing VALUES keyword 
+
+
+SQL> SPOOL OFF;
